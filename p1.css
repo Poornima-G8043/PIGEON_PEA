@@ -1,0 +1,47 @@
+/* ---------- TAG SELECTORS ---------- */
+h2 {
+    color: blue;
+    text-align: center;
+}
+
+h3 {
+    color: green;
+}
+
+p {
+    font-size: 16px;
+    color: black;
+}
+
+hr {
+    border: 2px solid gray;
+}
+
+div {
+    background-color: lightyellow;
+    padding: 10px;
+}
+
+/* ---------- CLASS SELECTOR ---------- */
+span.highlight {
+    color: red;
+    font-weight: bold;
+}
+
+/* ---------- ID SELECTOR ---------- */
+#timeStyle {
+    color: purple;
+    font-size: 18px;
+}
+
+/* ---------- ATTRIBUTE SELECTOR ---------- */
+img[alt] {
+    border: 3px solid black;
+    width: 150px;
+}
+
+/* ---------- PSEUDO CLASS SELECTOR ---------- */
+a:hover {
+    color: orange;
+    text-decoration: underline;
+}

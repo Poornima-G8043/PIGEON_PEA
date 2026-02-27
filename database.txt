@@ -1,0 +1,16 @@
+-- 1️⃣ Create a new database
+CREATE DATABASE pigeon_pea_db;
+
+-- 2️⃣ Select (use) that database
+USE pigeon_pea_db;
+
+-- 3️⃣ Create a table for storing predictions
+CREATE TABLE history (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    filename VARCHAR(255),
+    label VARCHAR(100),
+    predicted_at DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+-- ✅ Optional: Check if the table was created
+SHOW TABLES;

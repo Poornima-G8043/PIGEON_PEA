@@ -1,0 +1,60 @@
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+}
+
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+section {
+    background-color: white;
+    padding: 15px;
+    margin: 10px;
+}
+
+article h2 {
+    color: red;
+}
+
+figure {
+    text-align: center;
+}
+
+figcaption {
+    color: gray;
+    font-size: 14px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th {
+    background-color: lightblue;
+}
+
+td {
+    background-color: #eeeeee;
+}
+
+aside {
+    background-color: lightgray;
+    padding: 10px;
+    margin: 10px;
+}
+
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
